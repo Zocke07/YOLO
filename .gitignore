@@ -1,0 +1,13 @@
+# Ignore virtual environment
+Train/venv/
+Predict/venv/
+
+# Ignore large model weights
+*.pt
+*.pth
+
+# Ignore local dataset copies
+Train/datasets/
+Train/training_image
+Train/training_label
+Predict/datasets/
